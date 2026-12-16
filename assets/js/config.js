@@ -42,7 +42,7 @@ window.INVITATION_CONFIG = {
   "media": {
     "introVideo": "./assets/video/opening-v3.mp4",
     "introPoster": "./assets/images/opening-poster-v3.webp",
-    "music": "./media/music.mp3?v=2",
+    "music": "./media/music.mp3?v=3",
     "gallery": [
       {
         "src": "./media/gallery/03-v2.webp",
