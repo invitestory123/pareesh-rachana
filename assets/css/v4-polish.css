@@ -97,3 +97,109 @@
 @media (prefers-reduced-motion: reduce) {
   .cal-menu a, .cal-menu button { transition: none; }
 }
+
+/* Larger, clearer typography across mobile and desktop viewports */
+.eyebrow { font-size: .86rem; letter-spacing: .2em; }
+.v3-opening-cue { font-size: .82rem; }
+.music-toggle { font-size: .72rem; padding: 10px 14px; }
+
+.section-heading h2,
+.welcome-copy h2,
+.dress-copy h2,
+.gift-copy h2 {
+  font-size: clamp(3.2rem, 12vw, 4.8rem);
+}
+.countdown-section .section-heading h2 {
+  font-size: clamp(2.75rem, 10.5vw, 4.4rem);
+}
+
+.hero-welcome {
+  font-size: clamp(.78rem, 2.5vw, .95rem);
+  letter-spacing: .16em;
+}
+.couple-names h1,
+#brideName,
+#groomName {
+  font-size: clamp(3.15rem, 11.5vw, 4.9rem);
+  line-height: .96;
+}
+.couple-names p {
+  font-size: clamp(.74rem, 2.3vw, .88rem);
+  letter-spacing: .18em;
+}
+.couple-names small {
+  font-size: clamp(1.1rem, 3.8vw, 1.38rem);
+}
+.name-ampersand {
+  font-size: clamp(2.6rem, 7.5vw, 3.2rem);
+}
+.hero-invitation {
+  font-size: clamp(1.08rem, 3.2vw, 1.25rem);
+}
+.hero-closing {
+  font-size: clamp(.76rem, 2.4vw, .92rem);
+  letter-spacing: .15em;
+}
+.scroll-cue span { font-size: .68rem; }
+
+.welcome-copy p {
+  font-size: clamp(1.3rem, 3.8vw, 1.48rem);
+  max-width: 480px;
+}
+.signature, .closing-names {
+  font-size: clamp(2.75rem, 11vw, 3.9rem);
+}
+
+.date-kicker { font-size: clamp(.64rem, 2.1vw, .82rem); }
+.date-main { font-size: clamp(1.38rem, 5.4vw, 2.6rem); }
+.date-day { font-size: clamp(.88rem, 3.1vw, 1.18rem); }
+.scratch-note { font-size: clamp(1.15rem, 3.4vw, 1.28rem); }
+
+.countdown strong { font-size: clamp(3.5rem, 13vw, 7.2rem); }
+.countdown span { font-size: .82rem; letter-spacing: .15em; }
+
+.timeline time { font-size: .8rem; line-height: 1.25; letter-spacing: .05em; }
+.timeline h3 { font-size: clamp(1.75rem, 5vw, 2.25rem); }
+.timeline p { font-size: clamp(1.14rem, 3.4vw, 1.26rem); }
+@media (min-width: 700px) {
+  .timeline article {
+    grid-template-columns: 74px 1fr;
+    column-gap: 60px;
+  }
+}
+@media (max-width: 600px) {
+  .timeline article {
+    grid-template-columns: 56px 1fr;
+    column-gap: 56px;
+  }
+}
+
+.venue-card h2 { font-size: clamp(2.85rem, 10.5vw, 4.4rem); }
+.venue-card p { font-size: clamp(1.24rem, 3.7vw, 1.42rem); }
+.venue-map-button,
+.event-btn,
+.calendar-cta {
+  font-size: .78rem;
+  letter-spacing: .11em;
+}
+
+.dress-copy p,
+.gift-copy p {
+  font-size: clamp(1.24rem, 3.7vw, 1.42rem);
+}
+
+.event-list h3 { font-size: clamp(2.5rem, 7vw, 3.2rem); }
+.event-list p,
+.event-date {
+  font-size: .85rem;
+  letter-spacing: .09em;
+}
+.event-list small { font-size: clamp(1.18rem, 3.5vw, 1.3rem); }
+
+.closing-section .bismillah[data-bind="copy.dua"] {
+  white-space: normal;
+  font-size: clamp(1.42rem, 5.2vw, 2.35rem);
+}
+.dua-translation { font-size: clamp(1.08rem, 3.3vw, 1.24rem); }
+.closing-section h2 { font-size: clamp(2.9rem, 11vw, 4.4rem); }
+.closing-arch small { font-size: .8rem; letter-spacing: .15em; }
