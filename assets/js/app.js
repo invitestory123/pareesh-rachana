@@ -75,7 +75,7 @@
     if (brideEl) brideEl.innerHTML = formatSplitName(config.couple?.bride?.name);
     if (groomEl) groomEl.innerHTML = formatSplitName(config.couple?.groom?.name);
 
-    const coupleDisplay = `${firstName(config.couple?.bride?.name)} <span>&amp;</span> ${firstName(config.couple?.groom?.name)}`;
+    const coupleDisplay = `${firstName(config.couple?.groom?.name)} <span>&amp;</span> ${firstName(config.couple?.bride?.name)}`;
     const welcomeSig = $('#welcomeSignature');
     const closingNames = $('#closingNames');
     if (welcomeSig) welcomeSig.innerHTML = coupleDisplay;
@@ -104,7 +104,7 @@
     const audioEl = $('#backgroundMusic');
     if (audioEl && config.media?.music) {
       audioEl.src = config.media.music;
-      audioEl.volume = 0.45;
+      audioEl.volume = 0.22;
     }
 
     if (config.site?.title) {
@@ -118,7 +118,7 @@
     const labelEl = $('#musicLabel');
     if (!audioEl || !audioEl.src) return;
 
-    audioEl.volume = 0.45;
+    audioEl.volume = 0.22;
     const playPromise = audioEl.play();
     if (playPromise && typeof playPromise.then === 'function') {
       playPromise
@@ -616,7 +616,7 @@
   }
 
   function coupleNamesShort() {
-    return `${firstName(config.couple?.bride?.name)} & ${firstName(config.couple?.groom?.name)}`;
+    return `${firstName(config.couple?.groom?.name)} & ${firstName(config.couple?.bride?.name)}`;
   }
 
   function buildCalEvent(eventData) {
@@ -938,7 +938,7 @@
       addAllBtn.addEventListener('click', () => {
         const allCalEvents = events.map(buildCalEvent).filter(Boolean);
         if (allCalEvents.length) {
-          downloadIcs(allCalEvents, 'rachana-paresh-wedding-festivities.ics');
+          downloadIcs(allCalEvents, 'paresh-rachana-wedding-festivities.ics');
         }
       });
     }

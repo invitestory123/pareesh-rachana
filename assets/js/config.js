@@ -1,7 +1,7 @@
 window.INVITATION_CONFIG = {
   "site": {
-    "title": "Rachana & Paresh — Wedding Invitation · Gulnaar",
-    "description": "You are warmly invited to celebrate the wedding festivities of Rachana and Paresh on January 28–30, 2027."
+    "title": "Paresh & Rachana — Wedding Invitation · Gulnaar",
+    "description": "You are warmly invited to celebrate the wedding festivities of Paresh and Rachana on January 28–30, 2027."
   },
   "couple": {
     "brideInitial": "R",
@@ -14,7 +14,7 @@ window.INVITATION_CONFIG = {
     "groom": {
       "name": "Paresh",
       "relation": "Son of",
-      "parents": "Rohitbhai & Gayatriben"
+      "parents": "Rohitkumar & Gayatriben"
     }
   },
   "copy": {
@@ -22,7 +22,7 @@ window.INVITATION_CONFIG = {
     "invitation": "",
     "heroClosing": "as they begin their forever in\nlaughter and love.",
     "welcomeTitle": "A Beautiful Beginning",
-    "welcomeBody": "With hearts full of gratitude, we warmly invite you to join us as we celebrate this auspicious union of Rachana and Paresh with the blessings and love of our families. Your presence will make our joy complete.",
+    "welcomeBody": "With hearts full of gratitude, we warmly invite you to join us as we celebrate this auspicious union of Paresh and Rachana with the blessings and love of our families. Your presence will make our joy complete.",
     "gifts": "Your love, blessings, and warm wishes are the greatest gifts we could ever ask for. Your presence alone is a treasure.",
     "closing": "We can't wait to celebrate with you.",
     "dua": "Two hearts, one beautiful journey.",
@@ -34,7 +34,7 @@ window.INVITATION_CONFIG = {
     "day": "Friday",
     "time": "05:30 PM",
     "timezone": "IST",
-    "calendarEvent": "Wedding Ceremony — Rachana & Paresh",
+    "calendarEvent": "Wedding Ceremony — Paresh & Rachana",
     "calendarLocation": "Shree Balaji Greens Farms & Banquet, Tapovan Cir, GIDC Bhat, Bhat, Ahmedabad, Gujarat 380005, India",
     "calendarMapUrl": "https://maps.app.goo.gl/XqHeWzhVPvdLEss47?g_st=ic",
     "endIsoDate": "2027-01-29T22:00:00+05:30"
