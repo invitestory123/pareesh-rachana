@@ -19,6 +19,10 @@
       '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="25" r="12"/><circle cx="24" cy="25" r="7.5"/><path d="M9 13v22"/><path d="M7 13v6a2 2 0 0 0 4 0v-6"/><path d="M39 13v22"/><path d="M39 13c2.5 2 2.5 7 0 9"/></svg>',
     garba:
       '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 8v6"/><path d="M17 15c2.5-2 11.5-2 14 0l3 14c-6 3-14 3-20 0l3-14Z"/><path d="M17 22c4.5 2 9.5 2 14 0"/><path d="M14 36c3-2 17-2 20 0"/><circle cx="14" cy="14" r="1.5"/><circle cx="34" cy="14" r="1.5"/></svg>',
+    haldi:
+      '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 24h24a12 12 0 0 1-24 0Z"/><path d="M15 24c1-4 4.5-6.5 9-6.5s8 2.5 9 6.5"/><path d="M24 11c2.5 2 3.2 4.3 0 6.5-3.2-2.2-2.5-4.5 0-6.5Z"/><path d="M18 13c2 .6 3.3 2.2 3.5 4.2-2.1-.2-3.5-1.6-3.5-4.2Z"/><path d="M30 13c-2 .6-3.3 2.2-3.5 4.2 2.1-.2 3.5-1.6 3.5-4.2Z"/><path d="M18 39h12"/></svg>',
+    baarat:
+      '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 10v30"/><path d="M9 24a15 12 0 0 1 30 0"/><path d="M9 24c2.5 2.2 5 2.2 7.5 0 2.5 2.2 5 2.2 7.5 0 2.5 2.2 5 2.2 7.5 0 2.5 2.2 5 2.2 7.5 0"/><path d="M16 14.5l8 9.5 8-9.5"/><circle cx="24" cy="9" r="1.8"/></svg>',
     rings:
       '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="19" cy="29" r="10"/><circle cx="29" cy="29" r="10"/><path d="M29 15.5l-3-3.5 3-3 3 3z"/></svg>',
     valima:
@@ -75,7 +79,7 @@
     if (brideEl) brideEl.innerHTML = formatSplitName(config.couple?.bride?.name);
     if (groomEl) groomEl.innerHTML = formatSplitName(config.couple?.groom?.name);
 
-    const coupleDisplay = `${firstName(config.couple?.groom?.name)} <span>&amp;</span> ${firstName(config.couple?.bride?.name)}`;
+    const coupleDisplay = `${firstName(config.couple?.bride?.name)} <span>&amp;</span> ${firstName(config.couple?.groom?.name)}`;
     const welcomeSig = $('#welcomeSignature');
     const closingNames = $('#closingNames');
     if (welcomeSig) welcomeSig.innerHTML = coupleDisplay;
@@ -616,7 +620,7 @@
   }
 
   function coupleNamesShort() {
-    return `${firstName(config.couple?.groom?.name)} & ${firstName(config.couple?.bride?.name)}`;
+    return `${firstName(config.couple?.bride?.name)} & ${firstName(config.couple?.groom?.name)}`;
   }
 
   function buildCalEvent(eventData) {
@@ -938,7 +942,7 @@
       addAllBtn.addEventListener('click', () => {
         const allCalEvents = events.map(buildCalEvent).filter(Boolean);
         if (allCalEvents.length) {
-          downloadIcs(allCalEvents, 'paresh-rachana-wedding-festivities.ics');
+          downloadIcs(allCalEvents, 'rachana-paresh-wedding-festivities.ics');
         }
       });
     }
